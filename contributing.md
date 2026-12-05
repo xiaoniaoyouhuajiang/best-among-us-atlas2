@@ -188,4 +188,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Among Us · Updated 2026-12-04 · Shared under the MIT License*
+*Among Us · Updated 2026-12-05 · Shared under the MIT License*
